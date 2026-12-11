@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Excel Portfolio | Actuarial Science</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">EXCEL PORTFOLIO</a>
+    <nav>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Technical Skills</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <span class="eyebrow">TECHNICAL PROJECT PORTFOLIO</span>
+        <h1>Building analytical tools through Excel.</h1>
+        <p>
+            Applied spreadsheet engineering, financial modeling,
+            and statistical optimization.
+        </p>
+        <div class="hero-tags">
+            <span>Advanced Excel</span>
+            <span>VBA</span>
+            <span>Solver</span>
+            <span>Statistical Modeling</span>
+        </div>
+        <a href="#projects" class="primary-button">
+            Explore My Projects →
+        </a>
+    </div>
+    <div class="hero-visual">
+        <div class="visual-card">
+            <div class="visual-top">
+                <span>ANALYTICAL TOOLKIT</span>
+                <span class="status-dot"></span>
+            </div>
+            <div class="visual-grid">
+                <div><strong>01</strong><span>Optimization</span></div>
+                <div><strong>02</strong><span>Automation</span></div>
+                <div><strong>03</strong><span>Modeling</span></div>
+                <div><strong>04</strong><span>Analysis</span></div>
+            </div>
+            <div class="visual-footer">
+                EXCEL · VBA · FINANCIAL MATHEMATICS
+            </div>
+        </div>
+    </div>
+</section>
+
+<main>
+<section id="projects" class="section">
+    <div class="section-heading">
+        <div>
+            <span class="eyebrow">SELECTED WORK</span>
+            <h2>Featured Projects</h2>
+        </div>
+        <p>
+            A collection of applied projects demonstrating
+            advanced Excel functionality and analytical problem-solving.
+        </p>
+    </div>
+
+    <article class="project-card featured">
+        <div class="project-image">
+            <img src="assets/healthcare-preview.png"
+                 alt="Healthcare prediction Excel project"
+                 onerror="this.style.display='none'">
+            <div class="image-placeholder">01 / LASSO OPTIMIZATION</div>
+        </div>
+        <div class="project-content">
+            <span class="project-type">EXCEL · SOLVER · VBA</span>
+            <h3>Healthcare Cost Prediction Using LASSO</h3>
+            <p>
+                Developed an automated LASSO regression optimization
+                model and an interactive healthcare cost predictor
+                using Excel Solver, VBA, and advanced formulas.
+            </p>
+            <div class="tags">
+                <span>Solver</span>
+                <span>VBA Automation</span>
+                <span>Megaformulas</span>
+                <span>Predictive Modeling</span>
+            </div>
+            <a href="projects/healthcare.html" class="text-link">
+                Explore Project →
+            </a>
+        </div>
+    </article>
+
+    <div class="project-grid">
+        <article class="project-card">
+            <div class="project-image">
+                <img src="assets/retirement-preview.png"
+                     alt="Retirement calculator"
+                     onerror="this.style.display='none'">
+                <div class="image-placeholder">02 / FINANCIAL MODELING</div>
+            </div>
+            <div class="project-content">
+                <span class="project-type">EXCEL · FINANCIAL MODELING</span>
+                <h3>Retirement Age Calculator</h3>
+                <p>
+                    An interactive retirement planning calculator
+                    using 27 inputs, actuarial assumptions, and
+                    dynamic scenario analysis.
+                </p>
+                <div class="tags">
+                    <span>LAMBDA</span>
+                    <span>REDUCE</span>
+                    <span>Dynamic Arrays</span>
+                </div>
+                <a href="projects/retirement.html" class="text-link">
+                    Explore Project →
+                </a>
+            </div>
+        </article>
+
+        <article class="project-card">
+            <div class="project-image">
+                <img src="assets/amortization-preview.png"
+                     alt="Bond and loan amortization"
+                     onerror="this.style.display='none'">
+                <div class="image-placeholder">03 / THEORY OF INTEREST</div>
+            </div>
+            <div class="project-content">
+                <span class="project-type">EXCEL · FINANCIAL MATHEMATICS</span>
+                <h3>Bond & Loan Amortization</h3>
+                <p>
+                    Custom amortization schedules, bond pricing,
+                    loan payment calculations, and Macaulay duration.
+                </p>
+                <div class="tags">
+                    <span>Amortization</span>
+                    <span>Bond Pricing</span>
+                    <span>Duration</span>
+                </div>
+                <a href="projects/amortization.html" class="text-link">
+                    Explore Project →
+                </a>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section id="skills" class="section skills-section">
+    <span class="eyebrow">TECHNICAL BACKGROUND</span>
+    <h2>Tools & Techniques</h2>
+    <div class="skills-grid">
+        <div class="skill-card">
+            <h3>Advanced Excel</h3>
+            <p>Solver, VBA, PivotTables, Power Pivot, dynamic arrays,
+               advanced formulas, spreadsheet automation.</p>
+        </div>
+        <div class="skill-card">
+            <h3>Financial Modeling</h3>
+            <p>Retirement projections, bond pricing, amortization,
+               interest theory, and scenario analysis.</p>
+        </div>
+        <div class="skill-card">
+            <h3>Statistical Analysis</h3>
+            <p>Regression, LASSO, cross-validation, ANOVA,
+               hypothesis testing, and predictive modeling.</p>
+        </div>
+        <div class="skill-card">
+            <h3>Programming</h3>
+            <p>R, VBA, Python, Quarto, statistical computing,
+               and data visualization.</p>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="section about-section">
+    <span class="eyebrow">ABOUT</span>
+    <h2>Actuarial Science & Applied Analytics</h2>
+    <p>
+        I am an Actuarial Science student at Brigham Young University
+        with interests in financial mathematics, statistical modeling,
+        and spreadsheet engineering. I enjoy building practical
+        analytical tools that combine mathematical concepts with
+        advanced Excel functionality.
+    </p>
+    <div class="about-details">
+        <span>Brigham Young University</span>
+        <span>Actuarial Science</span>
+        <span>Expected Graduation: April 2028</span>
+    </div>
+</section>
+</main>
+
+<footer>
+    <p>ACTUARIAL SCIENCE · SPREADSHEET ENGINEERING · ANALYTICS</p>
+    <p>Project Portfolio · Winter 2027</p>
+</footer>
+
+</body>
+</html>
